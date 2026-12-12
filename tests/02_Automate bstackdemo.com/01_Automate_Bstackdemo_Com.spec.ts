@@ -57,7 +57,4 @@ test("Automate bstackdemo.com", async ({ page }) => {
 
   await page.screenshot({ path: "screenshotsBS/08-order-success.png" });
 
-  // 10. Pause execution
-  await page.pause();
-
 });
