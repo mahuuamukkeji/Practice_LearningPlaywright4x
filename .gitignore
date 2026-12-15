@@ -6,3 +6,8 @@ node_modules/
 /blob-report/
 /playwright/.cache/
 /playwright/.auth/
+
+
+# Custom Reiki report - include in GitHub
+#!/Reiki-report/         // that means if you want to save it in github then remove #
+#!/Reiki-report/**       // that means if you want to save everything inside Reiki-report in github** 

@@ -1,0 +1,8 @@
+{
+  "runId": "20261213_084453",
+  "tests": {
+    "chromium › 03_Katalon-demo-cura.herokuapp.com\\01_Katalon-demo-cura-Herokuapp-com.spec.ts › Katalon Demo Cura Herokuapp.com": "failed",
+    "firefox › 03_Katalon-demo-cura.herokuapp.com\\01_Katalon-demo-cura-Herokuapp-com.spec.ts › Katalon Demo Cura Herokuapp.com": "failed",
+    "webkit › 03_Katalon-demo-cura.herokuapp.com\\01_Katalon-demo-cura-Herokuapp-com.spec.ts › Katalon Demo Cura Herokuapp.com": "failed"
+  }
+}

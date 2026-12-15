@@ -24,12 +24,14 @@ export default defineConfig({
   /* Reporter to use. See https://playwright.dev/docs/test-reporters */
 
   //Mahuua Mukkerji ---- this code is for playwright built in HTML report
-  reporter: [['html'], ['./utils/CustomReporter.ts']],
+//   reporter: [['html'], ['./utils/CustomReporter.ts']],
 
-reporter: process.argv.includes('--list') ? 'list' : [
-  ['allure-playwright'],          // 1. Allure Reporter
-  ['./utils/CustomReporter.ts'],  // 2. Custom Reporter
-],
+// reporter: process.argv.includes('--list') ? 'list' : [
+//   ['allure-playwright'],          // 1. Allure Reporter
+//   ['./utils/CustomReporter.ts'],  // 2. Custom Reporter
+// ],
+
+reporter: 'list',
 
   /* Shared settings for all the projects below. See https://playwright.dev/docs/api/class-testoptions. */
   use: {

@@ -11,6 +11,6 @@ test('Multiple Element Filter', async ({ page }) => {
 
  const loginButton = page.locator('button[type="submit"]');
  await loginButton.click();
-
-  await page.pause();
+await page.pause();
+  
 });
